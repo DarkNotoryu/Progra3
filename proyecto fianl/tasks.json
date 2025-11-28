@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Parcial 3",
+    "subject": "Programacion III",
+    "due": "2025-11-28T11:59:00",
+    "priority": "Alta",
+    "reminder_minutes": 30,
+    "status": "Pendiente",
+    "description": "",
+    "id": "34a29038-d9c2-4e8b-86ca-74db17428484",
+    "notified": false,
+    "overdue_notified": false
+  }
+]

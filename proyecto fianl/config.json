@@ -1,0 +1,8 @@
+{
+  "theme": "light",
+  "default_reminder_minutes": 30,
+  "export_dir": "C:\\Users\\silva\\Desktop\\proyecto fianl",
+  "popup_notifications": true,
+  "ia_backend": "openai",
+  "calendar_enabled": true
+}
